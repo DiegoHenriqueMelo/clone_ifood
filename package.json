@@ -5,7 +5,8 @@
   "main": "index.js",
   "scripts": {
     "test": "pnpm -r test",
-    "typecheck": "pnpm -r typecheck"
+    "typecheck": "pnpm -r typecheck",
+    "arch": "depcruise apps packages --config .dependency-cruiser.cjs"
   },
   "keywords": [],
   "author": "",
@@ -20,6 +21,7 @@
   "packageManager": "pnpm@12.30.1",
   "type": "module",
   "devDependencies": {
+    "dependency-cruiser": "^18.9.1",
     "typescript": "~6.0.3"
   }
 }
