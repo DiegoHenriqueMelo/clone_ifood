@@ -35,7 +35,7 @@ module.exports = {
         path: "^packages/",
       },
       to: {
-        path: "^/api/src/modules/[^/]+/",
+        path: "^apps",
       },
     },
   ],
