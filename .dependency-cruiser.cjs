@@ -28,6 +28,16 @@ module.exports = {
         ],
       },
     },
+     {
+      name: "packages-sem-apps",
+      severity: "error",
+      from: {
+        path: "^packages/",
+      },
+      to: {
+        path: "^/api/src/modules/[^/]+/",
+      },
+    },
   ],
   options: {
     // Enxerga também os `import type`, que somem na compilação.

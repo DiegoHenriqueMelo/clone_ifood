@@ -1,6 +1,6 @@
 # Roteiro · clone do iFood por dentro
 
-**Progresso:** 0 de 17 etapas · 0 h de ~150 h · atualizado em 09/12/2026
+**Progresso:** 1 de 17 etapas · 6 h de ~150 h · atualizado em 25/12/2026
 
 ---
 
@@ -139,10 +139,10 @@ Cada etapa traz o par **exemplo resolvido (Claude) → sua tarefa (mesma forma)*
 **Dicas:** `pnpm-workspace.yaml` com `apps/*` e `packages/*`. Script na raiz: `"test": "pnpm -r test"`. Healthchecks: `pg_isready`, `redis-cli ping`, `rabbitmq-diagnostics -q ping`, `mongosh --eval "db.adminCommand('ping')"`. No Actions: `pnpm/action-setup` + `actions/setup-node` com `cache: pnpm`.
 
 **Pronto quando:**
-- [ ] `pnpm test`, `pnpm typecheck`, `pnpm lint` e `pnpm arch` verdes na raiz
-- [ ] as duas regras provadas com sabotagem
-- [ ] compose com os 4 serviços *healthy*
-- [ ] CI verde no primeiro PR
+- [x] `pnpm test`, `pnpm typecheck`, `pnpm lint` e `pnpm arch` verdes na raiz
+- [x] as duas regras provadas com sabotagem
+- [x] compose com os 4 serviços *healthy*
+- [x] CI verde no primeiro PR
 
 ### E1 · Acoplamento, conascência e coesão na prática · 5 h · semana 1
 
@@ -563,7 +563,7 @@ Situação: ⬜ a fazer · 🟡 em andamento · ✅ pronta (com a data)
 
 | # | Etapa | Horas | Semana | Situação |
 |---|---|---|---|---|
-| E0 | Fundação do monorepo | 6 | 1 | ⬜ |
+| E0 | Fundação do monorepo | 6 | 1 | ✅ 25/12/2026 |
 | E1 | Acoplamento, conascência e coesão | 5 | 1 | ⬜ |
 | E2 | identity: Google + JWT | 10 | 1–2 | ⬜ |
 | E3 | catalog + orders | 12 | 2 | ⬜ |
