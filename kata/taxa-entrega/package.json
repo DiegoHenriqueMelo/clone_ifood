@@ -1,0 +1,13 @@
+{
+  "name": "kata-taxa-entrega",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "vitest run --dir src",
+    "typecheck": "tsc --noEmit"
+  },
+  "type": "module",
+  "devDependencies": {
+    "vitest": "^5.1.2"
+  }
+}
