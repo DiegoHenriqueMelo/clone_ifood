@@ -1,8 +1,10 @@
+import { cents, Cents } from "./cents.js";
+
 export interface Entrega {
   distanciaKm: number;
   clima: "sol" | "chuva";
   horarioDePico: boolean;
-  desconto: number;
+  desconto: Cents;
 }
 
 export function calcularTaxa({
@@ -10,11 +12,11 @@ export function calcularTaxa({
   clima,
   horarioDePico,
   desconto,
-}: Entrega): number {
-  let taxa = 4 + distanciaKm * 1.5;
+}: Entrega): Cents {
+  let taxa = 400 + distanciaKm * 150;
   if (clima === "chuva") taxa *= 1.2;
   if (horarioDePico) taxa *= 1.3;
   taxa = Math.max(taxa - desconto, 0);
 
-  return Math.round(taxa * 100) / 100;
+  return cents(taxa);
 }

@@ -1,4 +1,6 @@
+import {cents, Cents} from "./cents.js"
+
 /** Parte da taxa que vai para o entregador. */
-export function calcularRepasse(taxa: number): number {
-  return Math.round(taxa * 0.8 * 100) / 100;
+export function calcularRepasse(taxa: Cents): Cents {
+  return cents(taxa * 0.8);
 }
